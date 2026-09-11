@@ -32,6 +32,7 @@
 | [[Mech Index]] | The "bestiary" and dev reference for all Feral Mechs, their roles, and scan data. |
 | [[Resources & Materials]] | The complete list of raw, refined, and specialized salvage materials. |
 | [[Biomes & Zones]] | Environmental rules, hazards, and the progression from the Prototype Zone to the Machina Vitalis. |
+| [[Encyclopedia]] | The in-game discovery log, scan counters (1/5), and registered wildlife data. |
 | [[Art Asset List]] | Tracking sheet for 3D models, textures, UI elements, and audio files. |
 
 ---
