@@ -10,6 +10,7 @@
 
 | Pillar | Description |
 |--------|-------------|
+| [[Development Philosophy]] | Data-driven architecture, world settings, modding, and multiplayer-ready foundations. |
 | [[Lore & World]] | The Cataclysm, the Machina Vitalis, the Aegis Algorithm, and the Engineer's crash landing. |
 | [[Art & Audio Direction]] | Modernized PS1 aesthetic, BlockBench workflow, texture atlasing, and industrial metal audio. |
 | [[UI & UX]] | HUD philosophy, inventory grids, building previews, and the Dead Space-style piloting rig. |
