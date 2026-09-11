@@ -35,7 +35,7 @@ Due to slashed funding and outdated tech, a navigation error occurs. You crash-l
 Furthermore, because the *Machina Vitalis* was built without comms, it never received updated biological parameters for the space-born humans. When your drop pod enters the atmosphere, the Factory's bio-scanners analyze your isotopic signature. Because you have spent your life drinking recycled station water and eating hydroponic food, your chemical barcode does not match Earth-baseline humans. The autonomous Factory flags you as an **Invasive Extraterrestrial Organism**, and the Aegis Algorithm swats your pod out of the sky.
 
 ## 5. The Surface & The 3-Stage Comms Arc
-While unconscious, you are found by the **Archivist Orb**—a data-gathering drone that hit its memory ceiling centuries ago and switched to "Delivery Mode." It interfaces with your [[The C.A.S.T. Gauntlet|C.A.S.T. Gauntlet]], teaching you to scan the [[The Feral Mechs|wildlife]] and register them to the [[Encyclopedia]].
+While unconscious, you are found by the **Archivist Orb**—a data-gathering drone that hit its memory ceiling centuries ago and switched to "Delivery Mode." It interfaces with your [[C.A.S.T. Gauntlet|The C.A.S.T. Gauntlet]], teaching you to scan the [[wildlife|The Feral Mechs]] and register them to the [[Encyclopedia]].
 
 Your ultimate goal is to broadcast the truth to the orbital stations via a 3-stage progression:
 1.  **The First Uplink:** You discover your pod's comms are broken. You build a comms device using the Prototype's parts, but the signal fails due to atmospheric interference.
