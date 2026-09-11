@@ -11,7 +11,8 @@
 | Pillar | Description |
 |--------|-------------|
 | [[Lore & World]] | The Cataclysm, the Machina Vitalis, the Aegis Algorithm, and the Engineer's crash landing. |
-| [[Art & Audio Direction]] | Modernized PS1 aesthetic, visual inspiration, workflow constraints, music, and SFX. |
+| [[Art & Audio Direction]] | Modernized PS1 aesthetic, BlockBench workflow, texture atlasing, and industrial metal audio. |
+| [[UI & UX]] | HUD philosophy, inventory grids, building previews, and the Dead Space-style piloting rig. |
 | [[The Player & Survival]] | The Engineer, the C.A.S.T. Gauntlet, the food/buff system, and early game progression. |
 | [[Base Stats & Entity Framework]] | The core math: Vitality, Agility, Strength, Utility, weight classes, posture, and threat logic. |
 | [[Combat System]] | Animation commitment, Primer/Detonator synergy, aggro, and the feel of melee vs. Mech combat. |
