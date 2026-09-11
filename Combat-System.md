@@ -1,18 +1,19 @@
 # Combat System
 
-Combat in [[Terraframe]] is **Action-Tactical**. It relies on positioning, weight classes, animation commitment, and synergistic teamwork between the [[The Player & Survival|Engineer]] and the [[The Companion Mech|Companion Mech]]. It draws inspiration from the deliberate combat of *Dark Souls* and the tactical weakness-hunting of *Monster Hunter*.
+Combat in [[Terraframe]] is **Action-Tactical**. It relies on positioning, weight classes, animation commitment, and synergistic teamwork between the [[Engineer|The Player & Survival]] and the [[Companion Mech|The Companion Mech]]. It draws inspiration from the deliberate combat of *Dark Souls* and the tactical weakness-hunting of *Monster Hunter*.
 
 ## 1. Core Stats (No Stamina)
 Stamina is removed entirely to prevent late-game irrelevance. Actions are limited by physical commitment (animation locks), weight, and momentum.
 
-*   [[Base Stats|Vitality (Mass & Poise)]]: Governs HP, Equip Load (Weight Class), Carry Capacity, and Poise (resistance to staggering).
-*   [[Base Stats|Agility (Servos & Hydraulics)]]: Governs base movement speed, dodge distance, and i-frame duration.
-*   [[Base Stats|Strength (Kinetics)]]: Scales the raw damage and stagger-potential of equipped weapons.
-*   [[Base Stats|Utility (C.A.S.T. Efficiency)]]: Governs scanning speed, salvage yield, and crafting/repair speeds.
+*   [[Vitality (Mass & Poise)|Base Stats]]: Governs HP, Equip Load (Weight Class), Carry Capacity, and Poise (resistance to staggering).
+*   [[Agility (Servos & Hydraulics)|Base Stats]]: Governs base movement speed, dodge distance, and i-frame duration.
+*   [[Strength (Kinetics)|Base Stats]]: Scales the raw damage and stagger-potential of equipped weapons.
+*   [[Utility (C.A.S.T. Efficiency)|Base Stats]]: Governs scanning speed, salvage yield, and crafting/repair speeds.
 
 ## 2. The Controls & UI
 Designed with Steam Deck and Mobile in mind, the UI relies on context and standard survival layouts.
 *   **The 10-Slot Hotbar:** Holds kinetic weapons, traps, and elemental grenades. Swapping is tied to enemy weaknesses.
+*   **The Dedicated Tool Button:** One button is permanently dedicated to the [[C.A.S.T. Gauntlet|The C.A.S.T. Gauntlet]]. It is always available for scanning, salvaging, and interacting, without taking up a hotbar slot.
 *   **Radial Command Menu (Toggle Pause):** Pressing the command button opens a radial menu and **pauses the game**. This allows for tactical, panic-free decision-making to issue orders to the Companion (e.g., *Use Detonator Skill, Taunt, Guard, Harvest*).
 
 ## 3. Animation Commitment & Weight Classes
@@ -33,4 +34,4 @@ Combat rewards coordination between the Engineer and the Companion.
 Enemies in [[The Feral Mechs]] do not just have HP; they have **Posture** and **Armor Plates**.
 *   Hitting armored fronts does reduced damage.
 *   Using Primer/Detonator synergies breaks armor plates, exposing glowing internal wiring (Weak Points).
-*   Breaking posture causes a massive stagger, allowing for a devastating "Salvage Strike" that yields bonus [[Items & Blueprints|Specialized Materials]].
+*   Breaking posture causes a massive stagger, allowing for a devastating "Salvage Strike" that yields bonus [[Specialized Materials|Items & Blueprints]].
