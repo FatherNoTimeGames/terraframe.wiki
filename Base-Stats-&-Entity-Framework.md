@@ -21,16 +21,14 @@ To prevent spreadsheet fatigue, stats are calculated using a standard Action-RPG
 *   **Gear & Parts (Flat Integers):** Armor and Mech parts provide flat integer additions to specific stats (e.g., Iron Chestplate = +15 Vitality).
 *   **Food, Mods & Abilities (Percentages):** Temporary buffs and utility mods provide percentage multipliers (e.g., "Nutrient Paste = +10% Max HP").
 
-## 4. Stat Overrides (Piloting the Mech)
-When the player mounts and pilots the Companion Mech, the controls remain identical to on-foot gameplay, but the **Mech's stats completely override the Player's stats** for the duration of the pilot session. The player's base stats are temporarily suppressed.
+## 4. Companion Progression: Parts vs. Core
+The Companion's capabilities are derived from three distinct sources:
 
-## 5. Companion Progression: Chassis vs. Core
-The Companion's stats are derived from two distinct sources, perfectly matching visual intuition and the game's crafting loop:
+*   **Parts (The Body / Base Stats & Active Skills):** Physical parts (legs, torso, arms, head, floats) provide the *Flat Base Integer Stats*, determine the mech's Weight Class, and grant **Active Skills** (e.g., a shield arm grants a Taunt; hover thrusters grant a Dash). Base stats increase when the player crafts and equips higher-tier parts, not via XP.
+*   **The Core (The Brain / Software Budget):** The Archivist Orb gains XP alongside the player via the unified Engineer Level. **Core Points are spent to install and upgrade Mod Programs** (passive software: utilities and stat overclocks), and Orb level gates how many Mod Slots are active. The Core grants no active abilities of its own.
+*   **See [[The Companion Mech]]** for socket layouts, hangar rules, and the Mod Program list.
 
-*   **The Chassis (The Body / Base Stats):** The physical legs, torso, and arms provide the *Flat Base Integer Stats* and determine the mech's physical role and weight class. The companion's base stats do not increase via traditional XP; they increase when the player crafts and equips a higher-tier Chassis (e.g., upgrading from a Scrap-Wolf to a Steel-Wolf).
-*   **The Core (The Brain / Gear & Multipliers):** The Archivist Orb acts as the companion's "skill tree." The player allocates Core Points into **Software Upgrades**, which provide percentage multipliers (e.g., +10% Attack Speed, +15% Carry Capacity) and unlock active abilities (Taunt, Repair Nanites).
-
-## 6. Poise & The Interruption System
+## 5. Poise & The Interruption System
 There is no separate "Posture Bar." Stagger is handled via a hidden Poise comparison, functioning as an interruption mechanic.
 *   **Poise Damage:** Every attack generates Poise Damage, scaled by the weapon's weight and the attacker's Strength.
 *   **Poise Threshold:** Every entity has a Poise value. If `Incoming Poise Damage > Defender's Poise`, the defender's current animation is canceled, and they are locked into a ~0.5s stagger/recovery animation.
@@ -40,26 +38,24 @@ There is no separate "Posture Bar." Stagger is handled via a hidden Poise compar
     *   *Heavy Load:* Shortest dodge distance (a quick side-step or armored brace), but the **longest** i-frame window. Relies on precise timing to turn armored mass into the attack and absorb it invincibly.
 *   **No Free Hyper-Armor:** No weight class grants hyper-armor outside of its dodge i-frames. Hyper-armor and stagger immunity come only from limited defensive tech and abilities with a short active duration and a long cooldown (the "oh shit button"), per [[The Player & Survival]].
 
-## 7. Unified Progression & XP
+## 6. Unified Progression & XP
 The player and the companion share a single "Engineer Level" and XP bar, preventing the companion from out-leveling the player and simplifying the UI.
 
 *   **XP Sources:**
-    *   *Scanning:* Large XP burst and blueprint unlocks (see the 1/5 mechanic below).
+    *   *Scanning:* Large XP burst and blueprint unlocks (see the Species Blueprint Set below).
     *   *Defeating/Salvaging:* Standard XP scaled to the enemy's tier.
     *   *Crafting:* Small XP trickle (rewards factory usage).
     *   *Base Building:* **Zero XP** (prevents macro-grinding via wall placement).
-*   **The 1/5 Scan Mechanic:** Every species has a set of up to 5 unique blueprints (e.g., Head, Chassis, Legs, Arms, Float/Tail/Weapon).
-    *   Scanning an individual mech grants base XP and adds 1 to the species' **Scan Counter (1/5)**.
-    *   You must scan **5 different mechs** of the same species to fill the counter to 5/5, which grants a massive bonus XP dump and unlocks the final specialized blueprint for that set.
-    *   *Scanning is Tactical:* Scanning alerts the target and initiates combat. Scanning is **not** protected by Poise; *any incoming hit cancels the scan*. This highly incentivizes the **Utility** stat, which increases scan speed, allowing players to scan and draw weapons before the enemy can interrupt them.
-    *   *Anti-Powerleveling:* Scan XP is capped by the player's current level. Example: a Level 5 player who sneaks into a late-game zone and scans a Level 50 boss receives only a small bravery bonus (e.g., 200 XP instead of the uncapped 5,000 XP), preserving early-game pacing.
+*   **The Species Blueprint Set:** Every species has a fixed set of scannable parts (e.g., 5 for small mechs, up to 8 for bosses). Scanning an individual mech grants base XP and adds 1 to that species' **Scan Counter**. Scanning as many *different individuals* as the set size completes the set, granting a massive bonus XP dump and unlocking the final specialized blueprint.
+    *   *Scanning is Tactical:* Scanning alerts the target and initiates combat. Scanning is **not** protected by Poise; *any incoming hit cancels the scan*. This highly incentivizes the **Utility** stat.
+    *   *Anti-Powerleveling:* Scan XP is capped by the player's current level. A Level 5 player scanning a Level 50 boss receives only a small bravery bonus, preserving early-game pacing.
 *   **Point Allocation:** Upon leveling up, the player receives two dedicated points:
     1.  **Engineer Point:** Allocated to the player's own Vitality, Agility, Strength, or Utility.
-    2.  **Core Point:** Allocated to the Companion Orb's Software Upgrades and Abilities.
+    2.  **Core Point:** Spent on Companion Mod Programs and software capacity (see Section 4).
 
-## 8. Boss Fights & Part Breaking
+## 7. Boss Fights & Part Breaking
 Bosses and large Feral Mechs utilize the same stat framework but with massively inflated numbers to create a "David vs. Goliath" feel.
 *   **Part HP:** Bosses do not just have one HP bar. Individual parts (e.g., Left Leg, Tail, Weapon Arm) have their own localized HP pools.
-*   **Part Breaking & Guaranteed Drops:** When a specific part's HP reaches zero, it shatters. Breaking specific parts **guarantees the drop of specialized materials** tied to that part (e.g., breaking a boss's tail guarantees the "High-Tensile Whipcord" needed to craft the tail weapon once its blueprint is unlocked via scanning).
-*   **Downed State:** Shattering a critical part often breaks the boss's overall Poise, causing them to collapse and enter a "Downed" state for 10–30 seconds, exposing a glowing weak point for the player to spam attacks.
-*   **CC Builds:** Crowd control (stuns, freezes, slows) is handled *outside* the Poise system via itemized strategy, specifically through the [[Combat System|Primer/Detonator Synergy]] (e.g., applying Cryo-Gel to freeze a boss regardless of its Poise).
+*   **Part Breaking & Guaranteed Drops:** When a specific part's HP reaches zero, it shatters. Breaking specific parts **guarantees the drop of specialized materials** tied to that part upon salvaging the corpse with the C.A.S.T. Gauntlet.
+*   **Exposed State:** Shattering a critical part collapses the enemy into a Downed state; for the **Exposed State** (10–30s) the exposed weak point takes bonus damage.
+*   **CC Builds:** Crowd control (stuns, freezes, slows) bypass Poise entirely and are handled by itemized strategy, specifically through the [[Combat System|Primer/Detonator Synergy]].
