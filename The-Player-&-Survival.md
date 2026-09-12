@@ -31,7 +31,7 @@ Following the *Valheim* model, food provides temporary stat buffs rather than ac
 *   **Stat Buffs:** Consuming food temporarily boosts specific base stats (see [[Base Stats & Entity Framework]]).
 *   **Healing:** Health regenerates slowly based on food buffs. Burst healing in combat comes from two sources:
     1.  Crafted consumables (e.g., Stim-Packs, Bio-Sutures) equipped on the 10-slot hotbar.
-    2.  Player tech and Companion Mech abilities (e.g., a Support Core's Repair Nanites skill).
+    2.  Crafted **Repair Nanites** for companion parts, applied in the field like a stim-pack (see [[The Companion Mech]]).
 
 ## 4. Carry, Logistics & Mod Slots
 *   **Companion as Pack Mule:** The Companion Mech has a default cargo capacity governed by the same stat as the player's carry capacity ([[Base Stats & Entity Framework|Vitality]]). This capacity is a **hard cap**; manual transfers that would overencumber the companion are rejected with an error to prevent physics glitches.
